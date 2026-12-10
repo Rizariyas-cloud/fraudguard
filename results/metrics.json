@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-12-10T16:02:58+00:00",
+  "model_version": "2.0.0",
+  "quick_run": false,
+  "dataset": {
+    "n_rows": 284807,
+    "n_fraud": 492,
+    "prevalence": 0.001727485630620034,
+    "days_covered": 1.9999074074074075,
+    "splits": {
+      "train": {
+        "rows": 170883,
+        "frauds": 295,
+        "prevalence": 0.0017263273701889597
+      },
+      "val": {
+        "rows": 56962,
+        "frauds": 99,
+        "prevalence": 0.0017380007724447878
+      },
+      "test": {
+        "rows": 56962,
+        "frauds": 98,
+        "prevalence": 0.0017204452090867595
+      }
+    }
+  },
+  "selection": {
+    "selected_model": "XGBoost (class-weighted)",
+    "runner_up": "Random Forest (balanced)",
+    "pr_auc_gap": 0.03447298859957981,
+    "combined_seed_std": 0.006128892909360627,
+    "within_noise": false,
+    "n_seeds": 3,
+    "verdict": "XGBoost (class-weighted) beats Random Forest (balanced) by 0.0345 validation PR-AUC, larger than the combined seed standard deviation (0.0061)."
+  },
+  "selected_model": {
+    "name": "XGBoost (class-weighted)",
+    "uses_smote": false
+  },
+  "threshold": {
+    "value": 0.05,
+    "chosen_on": "validation",
+    "method": "minimum expected cost subject to analyst capacity",
+    "val_recall": 0.8181818181818182,
+    "val_precision": 0.6428571428571429,
+    "val_alerts_per_day": 315.0112658534259,
+    "val_total_cost_per_day": 7510.393596722096,
+    "val_no_model_cost_per_day": 27726.291584653936,
+    "assumptions": {
+      "cost_per_review_eur": 2.5,
+      "review_minutes": 5,
+      "analyst_hourly_cost_eur": 30.0,
+      "fraud_loss_multiplier": 1.0,
+      "daily_review_capacity": 500
+    }
+  },
+  "test": {
+    "pr_auc": 0.8721531861308534,
+    "pr_auc_no_skill_baseline": 0.0017204452090867595,
+    "roc_auc": 0.9807351841271117,
+    "threshold": 0.05,
+    "precision": 0.6071428571428571,
+    "recall": 0.8673469387755102,
+    "f1": 0.7142857142857143,
+    "tp": 85,
+    "fp": 55,
+    "fn": 13,
+    "tn": 56809,
+    "ci95": {
+      "pr_auc": [
+        0.8078475103104458,
+        0.928106834226857
+      ],
+      "precision": [
+        0.5408805031446541,
+        0.671875
+      ],
+      "recall": [
+        0.7959183673469388,
+        0.9285714285714286
+      ]
+    },
+    "cost_per_day": {
+      "alerts_per_day": 350.01251761491767,
+      "fraud_loss_per_day": 4576.963687485587,
+      "review_cost_per_day": 875.0312940372942,
+      "total_cost_per_day": 5451.994981522881
+    },
+    "no_model_cost_per_day": 26613.276779532614
+  },
+  "drift": {
+    "simulated": true,
+    "windows": 6,
+    "windows_with_retrain_trigger": 6,
+    "windows_with_drift_flag": 6,
+    "windows_with_performance_flag": 0,
+    "reference": "training split (data drift), validation (scores and PR-AUC)",
+    "min_window_frauds": 20,
+    "psi_threshold": 0.2,
+    "pr_auc_drop_tolerance": 0.1
+  },
+  "runtime_seconds": 46.6
+}

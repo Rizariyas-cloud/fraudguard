@@ -1,0 +1,31 @@
+feature,label,mean_abs_shap
+V14,V14 (latent PCA component),2.167604
+V4,V4 (latent PCA component),2.0883284
+V12,V12 (latent PCA component),1.182031
+V3,V3 (latent PCA component),0.85319585
+V10,V10 (latent PCA component),0.79505014
+V11,V11 (latent PCA component),0.74783874
+V8,V8 (latent PCA component),0.7432291
+V1,V1 (latent PCA component),0.50608844
+V26,V26 (latent PCA component),0.49011785
+V21,V21 (latent PCA component),0.48372495
+V24,V24 (latent PCA component),0.4152054
+V19,V19 (latent PCA component),0.41104275
+V13,V13 (latent PCA component),0.3736362
+V22,V22 (latent PCA component),0.36610156
+V28,V28 (latent PCA component),0.36359048
+V9,V9 (latent PCA component),0.3510165
+V5,V5 (latent PCA component),0.34682924
+V16,V16 (latent PCA component),0.3438071
+V18,V18 (latent PCA component),0.34103262
+Amount,Amount (EUR),0.33834413
+V27,V27 (latent PCA component),0.30861285
+V20,V20 (latent PCA component),0.30608594
+Time,Time (seconds since first transaction),0.30553523
+V7,V7 (latent PCA component),0.29084843
+V15,V15 (latent PCA component),0.28859702
+V23,V23 (latent PCA component),0.21633857
+V6,V6 (latent PCA component),0.20874035
+V25,V25 (latent PCA component),0.18473718
+V17,V17 (latent PCA component),0.18148537
+V2,V2 (latent PCA component),0.1741779

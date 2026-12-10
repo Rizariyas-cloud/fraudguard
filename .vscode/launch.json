@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Train (full)", "type": "debugpy", "request": "launch", "module": "src.train", "cwd": "${workspaceFolder}"},
+    {"name": "API", "type": "debugpy", "request": "launch", "module": "uvicorn",
+     "args": ["src.api.main:app", "--port", "8000"], "cwd": "${workspaceFolder}"},
+    {"name": "Dashboard", "type": "debugpy", "request": "launch", "module": "streamlit",
+     "args": ["run", "dashboard/app.py"], "cwd": "${workspaceFolder}"}
+  ]
+}

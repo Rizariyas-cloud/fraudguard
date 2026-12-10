@@ -1,2 +1,18 @@
-data/creditcard.csv
-data/creditcard.csv
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Data: never commit the Kaggle dataset (size and licence)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# artifacts/, results/ and data/demo/ ARE committed after `make train`:
+# they are computed outputs that the deployed demo needs.
+
+.DS_Store
+.env
