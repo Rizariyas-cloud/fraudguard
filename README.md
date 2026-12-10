@@ -8,8 +8,21 @@ served through a FastAPI service with a Streamlit front-end, packaged in Docker.
 FraudGuard 2.0 rebuilds the FraudGuard dashboard I first made during my Luminar Technolab internship
 (2025), with a leak-free evaluation, model comparison, cost-based thresholding, explanations, an API and tests.
 
-**Live demo:** _add your Hugging Face Space link here after deploying (see deploy/DEPLOY.md)_
+**Run it:** `make serve` + `make dashboard`, or `make docker && make docker-run` (see GETTING_STARTED.md).
 
+## Screenshots
+
+**Overview:** a scored batch ranked for analyst review, with SHAP reasons per transaction (no labels shown).
+![Overview](docs/screenshots/overview.png)
+
+**Model performance:** five models compared on validation across three seeds.
+![Model performance](docs/screenshots/model-performance.png)
+
+**Threshold & cost:** missed fraud vs analyst workload under stated cost assumptions.
+![Threshold and cost](docs/screenshots/threshold-cost.png)
+
+**Explainability:** global importance and a per-transaction explanation.
+![Explainability](docs/screenshots/explainability.png)
 ## What it does
 
 | Part | What it does |
